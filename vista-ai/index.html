@@ -350,7 +350,43 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .invite{font-style:italic;color:var(--muted)}
 @media (max-width:800px){.spectrum{grid-template-columns:1fr}.spec-phones{gap:10px}.spec-phones figure{width:31%}.spec-phones .device{border-radius:20px;padding:4px}.spec-phones .device .screen{border-radius:16px}.spec-phones figcaption{font-size:12px}.loop{grid-template-columns:1fr}.loop>div{padding:14px 0}.loop>div::after{display:none}}
 </style>
-</head>
+<style id="refresh">
+/* 1: one accent system */
+.tg .ln,.lessons3 .ln,.lessons2 .ln,.uc figcaption .n{color:var(--ink)}
+.item,.tg,.lessons3 .proof,.lessons p,.spec-ends{border-image:none!important;border-color:var(--line)!important}
+.tg{border-top:1px solid var(--line)}
+.redo .lvl{color:var(--ink)}.redo .chips span::before{color:var(--muted)}
+.notes .open .label,.dark .notes .open .label{color:inherit}
+.note::before{color:var(--ink)}
+.dark .say{color:#fff}.dark .opener h2 .soft{color:#9fb3bd}.dark .say .soft{color:#9fb3bd}
+.model .tag{color:#9fb3bd}
+.chapters .bar i{background:var(--ink)}
+.matrix td span.c{background:var(--ink)}
+/* 2: hero figures match the homepage */
+.herofigs{gap:40px;border-top:0;padding-top:0;margin-top:64px}
+.herofigs>div{border-top:1px solid var(--ink);padding-top:18px}
+.herofigs b{font-size:clamp(44px,5.2vw,72px);font-weight:300;letter-spacing:-.045em;line-height:1}
+.herofigs p{color:#5f6266;margin-top:12px;max-width:24ch}
+/* 3 + 6: lessons without repeated figures, numerals in ink */
+.lessons3 .proof{border:0!important;padding:0;margin:0 0 14px;display:block}
+.lessons3 .proof b,.lessons3 .proof span{display:none}
+.lessons3 .proof a{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* 4: more work links match the homepage */
+.mwa{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+/* 5: verdict as text */
+.fig.verdict{align-self:end}.fig.verdict .label{font-size:15px;font-weight:600;color:var(--ink)}
+/* 8: loop */
+.loop .st b{font-size:15px;font-weight:600;letter-spacing:0;line-height:1.3;padding-top:14px}
+#assistant .figs .fig b{font-size:clamp(44px,5.2vw,72px);white-space:nowrap}
+@media (max-width:1000px){.opener>div:empty{display:none}}
+/* one column grid: asides line up with the opener's third column */
+@media (min-width:1001px){
+.block{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr) minmax(0,1fr);gap:44px}
+.block>:first-child{grid-column:1/3}.block>:nth-child(2){grid-column:3}
+#assistant .figs{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr) minmax(0,1fr);gap:44px}
+.model{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr) minmax(0,1fr);gap:44px}.model>:first-child{grid-column:1}.model>:nth-child(2){grid-column:2/4}
+}
+</style></head>
 <body>
 
 <nav class="top" aria-label="Sections">
@@ -371,9 +407,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <h1>Designs now start in AI. <span class="soft">I led how VistaPrint meets them.</span></h1>
     <p class="role">Senior Principal Product Designer (Director) · Vista AI</p>
     <p class="lead">I mapped how small businesses now shop and design, set VistaPrint's direction for conversational shopping, then designed and built the assistant that takes a customer's design from idea to cart.</p>
-    <p class="quiet"><a href="#evals">Including how the agent is tested and tuned ↓</a></p>
-    <p class="path"><a href="#research">Research</a><span>→</span><a href="#strategy">Strategy</a><span>→</span><a href="#assistant">Vista Assistant</a><span>→</span><a href="#vista-ai">Vista AI</a></p>
-    <div class="herofigs">
+            <div class="herofigs">
       <div><b>75 · 70</b><p>Situations written and test cases re-run before launch</p></div>
       <div><b>7 figures</b><p>Saved a year in support costs by Vista Assistant, with ~9% less need for human support</p></div>
       <div><b>5</b><p>Services, one conversation</p></div>
@@ -481,13 +515,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <p class="word long" aria-hidden="true">vista assistant</p>
     <div class="opener">
       <h2>AI for cost. <span class="soft">It worked.</span></h2>
-      <div><p class="label">Role</p><ul><li>Led experience strategy</li><li>Product owned by another team</li></ul></div>
+      <div></div>
       <div><p class="label">My role</p><p style="font-size:15px;margin-top:8px">I led the experience strategy for a product owned by another team, drawing on my AI strategy work for customers and inside the company.</p></div>
     </div>
     <div class="figs" style="margin-top:0">
       <div class="fig"><b>~9%</b><p>less reliance on human customer support.</p></div>
       <div class="fig"><b>7 figures</b><p>saved a year in support costs. The goal it was built for, and met.</p></div>
-      <div class="fig"><b class="muted">Cost, not sales</b><p>It met its cost goal but was never built to grow sales, and that became the brief for Vista AI.</p></div>
+      <div class="fig verdict"><p class="label">Cost, not sales</p><p>It met its cost goal but was never built to grow sales, and that became the brief for Vista AI.</p></div>
     </div>
     <div class="va">
       <div class="pair"><img src="media/va-welcome.jpg" alt="Vista Assistant welcome with four starters: shopping advice, past order, checkout support, design support"><img src="media/va-shopping.jpg" alt="Vista Assistant answering a premium business card request in text and offering a specialist"></div>
@@ -513,8 +547,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <p class="say">The immersive direction, built. <span class="soft">One conversation that finds the right product, checks the customer's own file, shows it on the product and gets it to the cart.</span></p>
       <aside class="notes" aria-label="Notes">
         <div><p class="label">Walkthrough</p><p>Recorded from my prototype. Press play, or pick a moment.</p></div>
-        <div><p class="label">Rule</p><p>Options the design depends on come before upload; the rest after.</p></div>
-        <div><p class="label">Rule</p><p>Every print check says what it checked. It never promises a perfect print.</p></div>
+        <div><p class="label">Rules I set</p><p>Options the design depends on come before upload; the rest after.</p><p>Every print check says what it checked. It never promises a perfect print.</p></div>
       </aside>
     </div>
     <div class="playband">
@@ -554,9 +587,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div class="together">
       <p class="kicker">Moving forward, together</p>
       <p class="say">An AI-first workflow was new to most of the teams it touched. <span class="soft">Much of my role was building bridges: getting leadership behind one direction, aligning the teams who own each piece, and keeping everyone moving at the same pace.</span></p>
-      <ul class="who" aria-label="Who I brought together">
-        <li>Leadership</li><li>Product</li><li>Engineering</li><li>Product discovery</li><li>Product config</li><li>Order management</li><li>Design validation</li><li>Help and content</li><li>Customer care</li>
-      </ul>
+      
       <div class="tg">
         <div><span class="ln">01</span><b>Executive buy-in</b><p>Research share-outs and the conversational AI directions turned a changing landscape into one direction leadership could back, decided in July 2026.</p></div>
         <div><span class="ln">02</span><b>One map for many owners</b><p>Every use case mapped to the team and service that owns it, so each team could see what Vista AI needed from them and why.</p></div>
@@ -643,9 +674,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <p class="body" style="max-width:62ch;margin-top:20px">Real conversations are reviewed for places where the agent's suggestion was wrong or could have been better. Each one is labelled with what went wrong and turned into a rule. Then the test cases are re-run to check the fix holds.</p>
         <div class="loop">
           <div><b>75</b><p>situations, each with what the customer says and what good looks like</p></div>
-          <div><b>Find</b><p>the weak suggestions in real conversations</p></div>
-          <div><b>Label</b><p>what went wrong, and why</p></div>
-          <div><b>Rule</b><p>written for the agent from each pattern</p></div>
+          <div class="st"><b>Find</b><p>the weak suggestions in real conversations</p></div>
+          <div class="st"><b>Label</b><p>what went wrong, and why</p></div>
+          <div class="st"><b>Rule</b><p>written for the agent from each pattern</p></div>
           <div><b>70</b><p>test cases re-run to check the fix holds</p></div>
         </div>
         <p class="loop-back">Failures go back into the situations, and the loop runs again.</p>
