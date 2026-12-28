@@ -405,6 +405,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .curve path{fill:none;stroke-width:2.5}.curve .up{stroke:#a3a6aa}.curve .down{stroke:var(--blue);stroke-width:3}
 .cap{font-size:14px;color:#76797d;margin-top:10px}
 </style>
+<style>
+.fw{font-size:17px;color:#fff;font-weight:600;margin-top:36px}
+.q4{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:10px 44px;counter-reset:q}
+.q4 li{counter-increment:q;font-size:17px;color:#b9cfd8;border-top:1px solid rgba(255,255,255,.25);padding-top:10px}
+.q4 li::before{content:counter(q,decimal-leading-zero);color:#9fb3bd;font-weight:600;font-size:13px;margin-right:12px}
+@media(max-width:820px){.q4{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <nav aria-label="Sections" class="top">
@@ -499,7 +506,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div>
 <div class="block" style="padding-top:0">
 <div>
-<p class="say">Conversational experiences were appearing all over the site, each built by a different team. <span class="soft">Different tone, different UI, sometimes two on one page, and none knew what the customer had said to the other.</span></p>
+<p class="say">Every team was building its own assistant. <span class="soft">Different tone, different UI, sometimes two on one page, none sharing what the customer said.</span></p>
+<p class="fw">I set one framework for all of them, built on four questions:</p>
+<ol class="q4"><li>One assistant or many?</li><li>Where does it live?</li><li>How does it work with the site?</li><li>How does it work with human help?</li></ol>
 </div>
 <aside aria-label="Notes" class="notes">
 <div><p class="label">Feb 2026</p><p>I synthesised four research tracks into one readout. I ran two: the outside-AI landscape and a competitor study of AI on retail sites.</p></div>
