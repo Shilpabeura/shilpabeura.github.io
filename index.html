@@ -395,6 +395,11 @@ a.wk.feature{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 @media (max-width:760px){.str{grid-template-columns:1fr;row-gap:36px}.tl>div{grid-template-columns:1fr;gap:4px}}
 @media (max-width:520px){.ld{grid-template-columns:1fr}}
 </style>
+<style>
+footer.has-peek{position:relative}
+footer .peek{position:absolute;left:0;bottom:calc(100% - 10px);height:230px;width:auto;pointer-events:none}
+@media(max-width:1399px){footer .peek{display:none}}
+</style>
 </head>
 <body>
 
@@ -511,7 +516,8 @@ a.wk.feature{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
   </div>
 </section>
 
-<footer>
+<footer class="has-peek">
+  <img class="peek" src="media/shilpa-peek.svg" alt="" aria-hidden="true">
   <div class="wrap"><span>Shilpa Beura · Senior Principal Product Designer (Director)</span><span><a href="mailto:shilpabeura@gmail.com">shilpabeura@gmail.com</a> · <a href="https://www.linkedin.com/in/shilpa-b-a30591a/">LinkedIn</a></span></div>
 </footer>
 </body>
