@@ -407,7 +407,47 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media (max-width:1000px){.evalshots{grid-template-columns:1fr}.hero-phones.z{flex-wrap:wrap}.hero-phones.z .device{width:44%}.hero-phones.z .device:nth-child(n){transform:none}}
 @media (max-width:700px){.tgrid [role=row]{grid-template-columns:1fr 1fr}.tgrid .th{display:none}.tgrid [role=row]:not(.th) span::before{content:attr(data-h);display:block;font-size:11px;font-weight:600;color:var(--muted)}}
 </style>
-</head>
+<style id="refresh">
+/* 1: hero figures match the homepage */
+.herofigs{gap:40px;border-top:0;padding-top:0;margin-top:64px}
+.herofigs>div{border-top:1px solid var(--ink);padding-top:18px}
+.herofigs b{font-size:clamp(44px,5.2vw,72px);font-weight:300;letter-spacing:-.045em;line-height:1}
+.herofigs p{color:#5f6266;margin-top:12px;max-width:24ch}
+/* 3: one accent */
+.item,.dark .item{border-image:none!important;border-bottom:1px solid var(--line)}
+.dark .item{border-bottom-color:rgba(255,255,255,.18)}
+.dark .opener h2 .soft{color:#9fb3bd}.dark .say{color:#fff}.dark .say .soft{color:#9fb3bd}
+.dark .notes .open .label{color:#fff}
+.intent .bar span:nth-child(1),.intent .keys span:nth-child(1) i{background:#d9dcde}
+.intent .bar span:nth-child(2),.intent .keys span:nth-child(2) i{background:#9fb3bd}
+.intent .bar span:nth-child(3),.intent .keys span:nth-child(3) i{background:#4f7e93}
+.intent .bar span:nth-child(4),.intent .keys span:nth-child(4) i{background:var(--night)}
+/* 4: team as a line */
+.teamline{font-size:16px;line-height:1.55;max-width:62ch;margin:28px 0 48px;color:var(--text)}
+.teamline span{font-weight:600;color:var(--ink)}
+/* 6: after figures without the card */
+.after{background:none;padding:0;border-radius:0}
+.after .figs .fig{border-top:1px solid var(--ink);padding-top:18px}
+.after .figs .fig b{font-size:clamp(44px,5.2vw,72px);font-weight:300;letter-spacing:-.045em;line-height:1}
+/* 7: more work, same as Vista AI */
+.morework{padding-top:96px}.notes:empty{display:none}@media (max-width:1000px){.morework{padding-top:40px}}
+.mw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto;gap:8px 40px;align-items:baseline;background:#fff;border-radius:6px;padding:32px 36px;text-decoration:none;color:var(--text);transition:box-shadow .2s}
+.mw:hover{box-shadow:0 20px 40px -28px rgba(16,48,61,.4)}
+.mwk{font-size:13px;color:var(--muted)}
+.mwt{grid-row:2;font-size:clamp(24px,2.4vw,32px);font-weight:300;color:var(--ink);letter-spacing:-.01em}
+.mwd{grid-row:1/3;grid-column:2;font-size:16px;line-height:1.55;align-self:center}
+.mwa{grid-row:1/3;grid-column:3;align-self:center;font-weight:600;color:var(--blue);white-space:nowrap}
+@media (max-width:800px){.mw{grid-template-columns:1fr;padding:24px}.mwt,.mwd,.mwa{grid-row:auto;grid-column:auto}}
+
+.mwa{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+@media (max-width:1000px){.opener>div:empty{display:none}}
+/* 2: asides on the opener grid */
+@media (min-width:1001px){
+.block{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr) minmax(0,1fr);gap:44px}
+.block>:first-child{grid-column:1/3}.block>:nth-child(2){grid-column:3}
+.after .figs{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr) minmax(0,1fr);gap:44px}
+}
+</style></head>
 <body>
 
 <nav class="top" aria-label="Sections">
@@ -428,7 +468,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <h1>Shoppers knew what they wanted. <span class="soft">Search couldn't hear it.</span></h1>
     <p class="role">Senior Product Designer, Personalization · Search &amp; Browse · Zalando · until end of 2023</p>
     <p class="lead">I led UX, research and product requirements for the Fashion Assistant's first launch, from search research to the 2023 beta. There was no playbook for building a product on a large language model then, so I also worked out how to test and improve one.</p>
-    <ul class="resp" aria-label="What I owned"><li>Product requirements</li><li>Research</li><li>User studies</li><li>Product design</li><li>Evals and prompt engineering</li><li>Stakeholder reviews</li><li>Product pipeline</li></ul>
+    
     <div class="herofigs">
       <div><b>Apr 2023</b><p>Beta announced, powered by ChatGPT</p></div>
       <div><b>4</b><p>Markets in the first launch</p></div>
@@ -467,8 +507,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
           <blockquote>"A sweatshirt made of wool, a high roll neck. It would be perfect with a leather skirt I have."</blockquote>
         </div>
         <div class="list">
-          <div class="item"><span class="n">1</span><div><h3>On Google, they describe it in full</h3><p>Shoppers with a clear picture typed long, detailed queries and trusted the results.</p></div></div>
-          <div class="item"><span class="n">2</span><div><h3>On a shop, they type two words</h3><p>The same people kept queries short on retail sites, then fell back on filters and browsing.</p></div></div>
+          <div class="item"><span class="n">01</span><div><h3>On Google, they describe it in full</h3><p>Shoppers with a clear picture typed long, detailed queries and trusted the results.</p></div></div>
+          <div class="item"><span class="n">02</span><div><h3>On a shop, they type two words</h3><p>The same people kept queries short on retail sites, then fell back on filters and browsing.</p></div></div>
         </div>
       </div>
       <aside class="notes" aria-label="Notes">
@@ -587,15 +627,32 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <div>
         <p class="kicker">What I carried into VistaPrint</p>
         <div class="list" style="margin-top:8px">
-          <div class="item"><span class="n">1</span><div><h3>Research intent before choosing the interface</h3><p>The conversation was the answer because of what people couldn't say in a search box.</p></div></div>
-          <div class="item"><span class="n">2</span><div><h3>Quality is a weekly practice, not a launch gate</h3><p>The 2023 loop became how I label and tune the agent at VistaPrint.</p></div></div>
-          <div class="item"><span class="n">3</span><div><h3>Conversation needs its own design system</h3><p>Dynamic answers, products inside replies, and feedback built in from the start.</p></div></div>
+          <div class="item"><span class="n">01</span><div><h3>Research intent before choosing the interface</h3><p>The conversation was the answer because of what people couldn't say in a search box.</p></div></div>
+          <div class="item"><span class="n">02</span><div><h3>Quality is a weekly practice, not a launch gate</h3><p>The 2023 loop became how I label and tune the agent at VistaPrint.</p></div></div>
+          <div class="item"><span class="n">03</span><div><h3>Conversation needs its own design system</h3><p>Dynamic answers, products inside replies, and feedback built in from the start.</p></div></div>
         </div>
-        <a class="next" href="../vista-ai/index.html">See Vista AI at VistaPrint <span>→</span></a>
-        <a class="next" style="margin-left:28px" href="../before-ai/index.html">Before AI: earlier work <span>→</span></a>
+        
       </div>
       <aside class="notes" aria-label="Notes"></aside>
     </div>
+  </div>
+</section>
+
+<section class="morework" aria-label="More work">
+  <div class="wrap">
+    <p class="kicker">More work</p>
+    <a class="mw" href="../vista-ai/index.html">
+      <span class="mwk">VistaPrint · 2025 to 2026</span>
+      <span class="mwt">Vista AI</span>
+      <span class="mwd">Where the 2023 way of working went next: research, strategy and an agent that takes a design from idea to cart.</span>
+      <span class="mwa">Read the case study →</span>
+    </a>
+    <a class="mw" href="../before-ai/index.html" style="margin-top:16px">
+      <span class="mwk">MathWorks, Verizon, InRootz, CommonFloor</span>
+      <span class="mwt">Before AI</span>
+      <span class="mwd">A selection from a longer list, to show the range: enterprise tools, consumer apps and a start-up from zero.</span>
+      <span class="mwa">See the work →</span>
+    </a>
   </div>
 </section>
 
