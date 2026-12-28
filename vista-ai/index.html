@@ -399,7 +399,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .opt p{font-size:15.5px;margin-top:8px;max-width:40ch}
 .otag{display:inline-block;margin-top:14px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#fff}
 .otag.no{color:#7f97a2}
-@media (max-width:1000px){.optrow{grid-template-columns:1fr;gap:28px}}</style><style>.about-s{padding-top:96px}.about-s .k{font-size:17px;font-weight:600;color:var(--ink);margin-bottom:20px}</style></head>
+@media (max-width:1000px){.optrow{grid-template-columns:1fr;gap:28px}}</style><style>.about-s{padding-top:96px}.about-s .k{font-size:17px;font-weight:600;color:var(--ink);margin-bottom:20px}</style><style>
+.curve{width:100%;height:auto;margin-top:36px;font-family:var(--sans)}
+.curve .ax{font-size:17px;fill:#76797d}.curve .lb{font-size:19px;fill:#3c3f43}.curve .lb.b{fill:var(--blue);font-weight:600}
+.curve path{fill:none;stroke-width:2.5}.curve .up{stroke:#a3a6aa}.curve .down{stroke:var(--blue);stroke-width:3}
+.cap{font-size:14px;color:#76797d;margin-top:10px}
+</style>
+</head>
 <body>
 <nav aria-label="Sections" class="top">
 <div class="wrap">
@@ -440,7 +446,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div>
 <div class="block" style="padding-top:0">
 <div>
-<p class="say">Before anyone asked for an assistant, I looked at where our customers already were: <span class="soft">inside AI chat, planning their print with it.</span></p><p class="body" style="max-width:58ch;margin-top:20px">When those customers reached VistaPrint, they had to redo what they had already settled in the chat: pick the paper again, re-enter the quantity, re-type the copy and re-upload their files.</p>
+<p class="say">Before anyone asked for an assistant, I looked at where our customers already were: <span class="soft">inside AI chat, planning their print with it.</span></p><p class="body" style="max-width:58ch;margin-top:20px">Think of Emma, opening a bakery. She brainstorms a name, copy and a logo in ChatGPT, then comes to VistaPrint for business cards and a sign.</p><p class="body" style="max-width:58ch;margin-top:12px">When customers like her reached VistaPrint, they had to redo what they had already settled in the chat: pick the paper again, re-enter the quantity, re-type the copy and re-upload their files.</p>
 <div class="figs">
 <div class="fig"><b>55%</b><p>of small businesses already use AI, led by content creation and image generation</p></div>
 <div class="fig"><b>14%</b><p>conversion for shoppers arriving from AI, against about 10% for other traffic</p></div>
@@ -451,6 +457,33 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <div><p class="label">Method</p><p>8 AI platforms and browsers, plus secondary research.</p></div>
 <div><p class="label">Figures</p><p>My qual and quant research, with industry surveys.</p></div>
 <div><p class="label">Also found</p><p>AI describes us as the practical, budget choice. Premium and "create it yourself" belong to others.</p></div>
+</aside>
+</div>
+<div class="block curve-b">
+<div>
+<p class="kicker">What I concluded</p>
+<p class="say">The longer people work with AI, <span class="soft">the better it gets at ideas and the worse it gets at print.</span></p>
+<svg viewBox="0 0 980 520" class="curve" role="img" aria-label="My model: output quality against engagement. Product discovery, localisation and copy keep improving. Brand identity and print layout rise, then fall as people keep trying.">
+<line x1="60" y1="460" x2="900" y2="460" stroke="#18191a" stroke-width="1.5"/>
+<line x1="60" y1="460" x2="60" y2="20" stroke="#18191a" stroke-width="1.5"/>
+<text x="60" y="500" class="ax">Engagement: time and number of prompts →</text>
+<text transform="translate(28 460) rotate(-90)" class="ax">Output quality →</text>
+<path d="M60 460 C140 210 220 80 420 62" class="up"/>
+<path d="M60 460 C160 240 250 110 510 96" class="up"/>
+<path d="M60 460 C180 270 290 150 590 130" class="up"/>
+<path d="M60 460 C240 310 410 215 550 232 S 710 310 750 328" class="down"/>
+<path d="M60 460 C220 330 370 252 490 262 S 670 372 750 408" class="down"/>
+<text x="430" y="66" class="lb">Product discovery</text>
+<text x="520" y="100" class="lb">Localisation</text>
+<text x="600" y="134" class="lb">Copy and messaging</text>
+<text x="762" y="332" class="lb b">Brand identity</text>
+<text x="762" y="412" class="lb b">Print layout</text>
+</svg>
+<p class="cap">My model, from my research across 8 AI platforms and browsers, Oct–Nov 2025.</p>
+</div>
+<aside aria-label="Notes" class="notes">
+<div><p class="label">Where AI works</p><p>Finding products, adapting content, writing copy, generating ideas.</p></div>
+<div><p class="label">Where it breaks</p><p>Print-ready files, and ordering printed products with your own design in them. Platforms say "print-ready" and hand over a mock-up.</p></div>
 </aside>
 </div>
 </div>
