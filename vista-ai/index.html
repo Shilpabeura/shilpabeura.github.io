@@ -412,6 +412,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .q4 li::before{content:counter(q,decimal-leading-zero);color:#9fb3bd;font-weight:600;font-size:13px;margin-right:12px}
 @media(max-width:820px){.q4{grid-template-columns:1fr}}
 </style>
+<style>
+.user-s{padding-top:72px}
+.user-s .k{font-size:17px;font-weight:600;color:var(--ink);margin-bottom:20px}
+.traits3{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr) minmax(0,1fr);gap:44px;margin-top:44px}
+.traits3>div{border-top:1px solid var(--line);padding-top:16px}
+.traits3 h3{font-size:20px;font-weight:600;color:var(--ink);margin:0}
+.traits3 p{font-size:15.5px;margin-top:8px;max-width:36ch}
+@media(max-width:820px){.traits3{grid-template-columns:1fr;gap:24px}}
+</style>
 </head>
 <body>
 <nav aria-label="Sections" class="top">
@@ -443,6 +452,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <!-- 01 RESEARCH -->
 <section class="about-s" aria-label="About VistaPrint"><div class="wrap"><p class="k">About VistaPrint</p><p class="say" style="max-width:30ch">Print and design for small businesses. <span class="soft">More than 17 million businesses served, from business cards and signage to clothing and packaging, with the design tools to make them.</span></p></div></section>
 
+<section class="about-s user-s" aria-label="Who it's for"><div class="wrap"><p class="k">Who it's for</p><p class="say" style="max-width:34ch">A small business owner like Emma. <span class="soft">She's opening a bakery and needs business cards and a sign.</span></p><div class="traits3">
+<div><h3>Not a designer</h3><p>She has a logo, an idea and no wish to learn design software.</p></div>
+<div><h3>Short on time</h3><p>Printing is one job among many in a launch week.</p></div>
+<div><h3>Already plans in AI</h3><p>She brainstorms the name, copy and logo in ChatGPT before she opens a print site.</p></div>
+</div></div></section>
+
 <section id="research">
 <div class="wrap">
 <p aria-hidden="true" class="word">research</p>
@@ -453,7 +468,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div>
 <div class="block" style="padding-top:0">
 <div>
-<p class="say">Before anyone asked for an assistant, I looked at where our customers already were: <span class="soft">inside AI chat, planning their print with it.</span></p><p class="body" style="max-width:58ch;margin-top:20px">Think of Emma, opening a bakery. She brainstorms a name, copy and a logo in ChatGPT, then comes to VistaPrint for business cards and a sign.</p><p class="body" style="max-width:58ch;margin-top:12px">When customers like her reached VistaPrint, they had to redo what they had already settled in the chat: pick the paper again, re-enter the quantity, re-type the copy and re-upload their files.</p>
+<p class="say">Before anyone asked for an assistant, I looked at where our customers already were: <span class="soft">inside AI chat, planning their print with it.</span></p><p class="body" style="max-width:58ch;margin-top:20px">When customers like Emma reached VistaPrint, they had to redo what they had already settled in the chat: pick the paper again, re-enter the quantity, re-type the copy and re-upload their files.</p>
 <div class="figs">
 <div class="fig"><b>55%</b><p>of small businesses already use AI, led by content creation and image generation</p></div>
 <div class="fig"><b>14%</b><p>conversion for shoppers arriving from AI, against about 10% for other traffic</p></div>
