@@ -379,6 +379,21 @@ a.wk.feature{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 .stack .s2{left:20%;top:48%;width:48%;aspect-ratio:768/400}
 .wk-pair .wk-img.stack .device.s3{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:23%;height:auto;aspect-ratio:416/912;margin:0;padding:5px;border-radius:24px}
 .stack .s3 .screen{border-radius:19px}.stack .s3 img{object-fit:contain;background:#fff}
+
+/* What I bring, How I lead, Career: large light titles, numbers matched to hero */
+.str{grid-template-columns:1fr 1fr;column-gap:64px;row-gap:56px}
+.str b{font-size:clamp(30px,3vw,42px);font-weight:300;letter-spacing:-.025em;line-height:1.1;margin:0 0 16px;max-width:16ch}
+.str p{max-width:44ch;font-size:16px}
+.ld{gap:40px}
+.ld>div{border-top:0;padding-top:0}
+.ld b{font-size:clamp(44px,5.2vw,72px);letter-spacing:-.045em;line-height:1}
+.ld .h{margin-top:12px}
+.tl>div{grid-template-columns:160px minmax(0,.9fr) minmax(0,1fr);padding:22px 0}
+.tl b{font-size:clamp(26px,2.6vw,36px);font-weight:300;letter-spacing:-.025em;line-height:1.1}
+.tl span:last-child{font-size:16px}
+@media (max-width:1000px){.ld{grid-template-columns:1fr 1fr;row-gap:32px}}
+@media (max-width:760px){.str{grid-template-columns:1fr;row-gap:36px}.tl>div{grid-template-columns:1fr;gap:4px}}
+@media (max-width:520px){.ld{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
