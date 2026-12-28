@@ -373,6 +373,12 @@ a.wk.feature{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 @media (max-width:1000px){.ld{grid-template-columns:1fr 1fr;row-gap:32px}}
 @media (max-width:700px){.ld{grid-template-columns:1fr}}
 .lockn{font-size:13px;color:var(--muted);margin-top:10px}
+.wk-pair .wk-img.stack{position:relative;display:block;padding:0;overflow:hidden;min-height:260px}
+.stack .s1,.stack .s2{position:absolute;border-radius:6px;background:#fff;box-shadow:0 22px 44px -24px rgba(16,48,61,.45);object-fit:cover;object-position:left top}
+.stack .s1{left:6%;top:12%;width:56%;aspect-ratio:1003/600}
+.stack .s2{left:20%;top:48%;width:48%;aspect-ratio:768/400}
+.wk-pair .wk-img.stack .device.s3{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:23%;height:auto;aspect-ratio:416/912;margin:0;padding:5px;border-radius:24px}
+.stack .s3 .screen{border-radius:19px}.stack .s3 img{object-fit:contain;background:#fff}
 </style>
 </head>
 <body>
@@ -429,7 +435,7 @@ a.wk.feature{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
         </div>
       </a>
       <a class="wk" href="before-ai/index.html">
-        <div class="wk-img grey collage"><img class="c1" src="media/b-vz-1.jpg" alt="Verizon Mobile Conference Connect onboarding"><img src="media/b-icon-2.jpg" alt="Simulink block icon editor at MathWorks"><img src="media/b-map-2.jpg" alt="CommonFloor map search for real estate"><img src="media/b-diag-1.jpg" alt="Simulink smart diagnostics with suggested actions"><img src="media/b-inr-1.jpg" alt="InRootz screens for India's heritage, online"></div>
+        <div class="wk-img grey stack"><img class="s1" src="before-ai/media/diag-3.jpg" alt="Simulink smart diagnostics at MathWorks"><img class="s2" src="before-ai/media/map-2.jpg" alt="CommonFloor map search for real estate"><div class="device s3"><div class="screen"><img src="before-ai/media/vz-2.jpg" alt="Verizon Mobile Conference Connect: a call in progress"></div></div></div>
         <div class="wk-txt">
           <p class="meta">MathWorks, Verizon, InRootz, CommonFloor · 2012 to 2021</p>
           <h2>Before AI</h2>
